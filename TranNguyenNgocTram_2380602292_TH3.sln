@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TranNguyenNgocTram_2380602292_TH3", "TranNguyenNgocTram_2380602292_TH3.csproj", "{621ECBDE-94B0-4315-8206-76DE86D3607C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TH3_BT3", "TH3_BT3\TH3_BT3.csproj", "{473A67E3-1A85-4A30-AE70-A5217F087786}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{621ECBDE-94B0-4315-8206-76DE86D3607C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{621ECBDE-94B0-4315-8206-76DE86D3607C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{621ECBDE-94B0-4315-8206-76DE86D3607C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{621ECBDE-94B0-4315-8206-76DE86D3607C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{473A67E3-1A85-4A30-AE70-A5217F087786}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{473A67E3-1A85-4A30-AE70-A5217F087786}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{473A67E3-1A85-4A30-AE70-A5217F087786}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{473A67E3-1A85-4A30-AE70-A5217F087786}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9E1D5F0-2983-4D29-82DE-446BF4365B27}
+	EndGlobalSection
+EndGlobal
